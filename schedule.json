@@ -1,6 +1,16 @@
 {
-  "items": [],
+  "items": [
+    {
+      "id": "v1218162442b2e8",
+      "title": "TEST - nicht posten",
+      "slot": "2026-12-18 16:24",
+      "asset_id": 901708890,
+      "asset_name": "v1218162442b2e8.mp4",
+      "text": "Das ist nur ein Test vom TikTok Manager. Nicht posten!",
+      "status": "pending"
+    }
+  ],
   "replies": [],
   "tg_offset": 0,
-  "updated": "2026-12-18 16:21"
+  "updated": "2026-12-18 16:24"
 }
