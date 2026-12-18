@@ -7,7 +7,12 @@
       "asset_id": 901708890,
       "asset_name": "v1218162442b2e8.mp4",
       "text": "Das ist nur ein Test vom TikTok Manager. Nicht posten!",
-      "status": "pending"
+      "status": "sent",
+      "sent_at": "2026-12-18 21:00",
+      "tg_message_ids": [
+        20,
+        21
+      ]
     },
     {
       "id": "v1218200856166b",
@@ -16,7 +21,12 @@
       "asset_id": 902601073,
       "asset_name": "v1218200856166b.mp4",
       "text": "TikTok Manager Video 13",
-      "status": "pending"
+      "status": "sent",
+      "sent_at": "2026-12-18 21:00",
+      "tg_message_ids": [
+        22,
+        23
+      ]
     },
     {
       "id": "v12182011418c8b",
@@ -25,7 +35,12 @@
       "asset_id": 902609233,
       "asset_name": "v12182011418c8b.mp4",
       "text": "TikTok Manager Video 1",
-      "status": "pending"
+      "status": "sent",
+      "sent_at": "2026-12-18 21:00",
+      "tg_message_ids": [
+        24,
+        25
+      ]
     },
     {
       "id": "v1218200853d8af",
@@ -217,7 +232,20 @@
       "status": "pending"
     }
   ],
-  "replies": [],
-  "tg_offset": 0,
+  "replies": [
+    {
+      "message_id": 4,
+      "text": "/start",
+      "reply_to": null,
+      "video": null
+    },
+    {
+      "message_id": 18,
+      "text": "https://vm.tiktok.com/ZGd4wwCo3/",
+      "reply_to": null,
+      "video": null
+    }
+  ],
+  "tg_offset": 820548312,
   "updated": "2026-12-18 20:58"
 }
