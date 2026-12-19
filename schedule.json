@@ -7,7 +7,12 @@
       "asset_id": 902598172,
       "asset_name": "v1218200853d8af.mp4",
       "text": "TikTok Manager Video 7",
-      "status": "pending"
+      "status": "sent",
+      "sent_at": "2026-12-19 15:57",
+      "tg_message_ids": [
+        27,
+        28
+      ]
     },
     {
       "id": "v12182008516275",
