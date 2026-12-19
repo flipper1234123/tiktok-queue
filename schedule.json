@@ -1,34 +1,6 @@
 {
   "items": [
     {
-      "id": "v1218200853d8af",
-      "title": "TikTok Manager Video 7",
-      "slot": "2026-12-19 12:00",
-      "asset_id": 902598172,
-      "asset_name": "v1218200853d8af.mp4",
-      "text": "TikTok Manager Video 7",
-      "status": "sent",
-      "sent_at": "2026-12-19 15:57",
-      "tg_message_ids": [
-        27,
-        28
-      ]
-    },
-    {
-      "id": "v12182008516275",
-      "title": "TikTok Manager Video 1",
-      "slot": "2026-12-19 18:00",
-      "asset_id": 902598247,
-      "asset_name": "v12182008516275.mp4",
-      "text": "TikTok Manager Video 1",
-      "status": "sent",
-      "sent_at": "2026-12-19 20:04",
-      "tg_message_ids": [
-        29,
-        30
-      ]
-    },
-    {
       "id": "v121820085624e9",
       "title": "TikTok Manager Video 14",
       "slot": "2026-12-19 20:10",
@@ -198,9 +170,27 @@
       "asset_name": "v12182011437454.mp4",
       "text": "TikTok Manager Video 7",
       "status": "pending"
+    },
+    {
+      "id": "v12182011446ec9",
+      "title": "TikTok Manager Video 10",
+      "slot": "2026-12-25 12:00",
+      "asset_id": 907323645,
+      "asset_name": "v12182011446ec9.mp4",
+      "text": "TikTok Manager Video 10",
+      "status": "pending"
+    },
+    {
+      "id": "v1218201144b069",
+      "title": "TikTok Manager Video 8",
+      "slot": "2026-12-25 20:15",
+      "asset_id": 907323744,
+      "asset_name": "v1218201144b069.mp4",
+      "text": "TikTok Manager Video 8",
+      "status": "pending"
     }
   ],
   "replies": [],
   "tg_offset": 820548312,
-  "updated": "2026-12-18 21:14"
+  "updated": "2026-12-19 20:06"
 }
