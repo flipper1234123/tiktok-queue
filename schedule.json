@@ -49,7 +49,12 @@
       "asset_id": 902598373,
       "asset_name": "v1218200851437c.mp4",
       "text": "TikTok Manager Video 2",
-      "status": "pending"
+      "status": "sent",
+      "sent_at": "2026-12-20 20:34",
+      "tg_message_ids": [
+        37,
+        38
+      ]
     },
     {
       "id": "v12182008562e9b",
@@ -58,7 +63,12 @@
       "asset_id": 902601308,
       "asset_name": "v12182008562e9b.mp4",
       "text": "TikTok Manager Video 15",
-      "status": "pending"
+      "status": "sent",
+      "sent_at": "2026-12-20 20:34",
+      "tg_message_ids": [
+        39,
+        40
+      ]
     },
     {
       "id": "v1218201142b8c7",
@@ -67,7 +77,12 @@
       "asset_id": 902609393,
       "asset_name": "v1218201142b8c7.mp4",
       "text": "TikTok Manager Video 3",
-      "status": "pending"
+      "status": "sent",
+      "sent_at": "2026-12-20 20:34",
+      "tg_message_ids": [
+        41,
+        42
+      ]
     },
     {
       "id": "v121820085496d9",
