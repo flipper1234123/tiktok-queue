@@ -35,7 +35,12 @@
       "asset_id": 902598303,
       "asset_name": "v12182008549da2.mp4",
       "text": "TikTok Manager Video 8",
-      "status": "pending"
+      "status": "sent",
+      "sent_at": "2026-12-20 16:13",
+      "tg_message_ids": [
+        35,
+        36
+      ]
     },
     {
       "id": "v1218200851437c",
