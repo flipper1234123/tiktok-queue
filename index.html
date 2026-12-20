@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#10131b">
+  <title>Live Recorder</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div><div class="eyebrow">DEIN STREAM-DASHBOARD</div><h1>LIVE RECORDER</h1></div>
+    <span class="status"><i></i> Lokal bereit</span>
+  </header>
+  <main>
+    <section class="hero">
+      <div><div class="eyebrow">ÜBERSICHT</div><h2>Deine Accounts</h2><p>Accounts verwalten und Aufnahmen sammeln.</p></div>
+      <div class="count" id="accountCount">0</div>
+    </section>
+    <section class="panel">
+      <h3>TikTok-Account hinzufügen</h3>
+      <form id="accountForm">
+        <input id="username" autocomplete="off" placeholder="@benutzername" maxlength="40" required>
+        <button type="submit">Hinzufügen</button>
+      </form>
+      <p class="hint">Diese Starter-App speichert deine Liste nur auf diesem Gerät. Sie überwacht TikTok noch nicht automatisch.</p>
+    </section>
+    <section class="panel">
+      <div class="section-head"><h3>Überwachte Accounts</h3><span class="muted" id="watchLabel">0 Accounts</span></div>
+      <div id="accounts" class="empty">Noch keine Accounts hinzugefügt.</div>
+    </section>
+    <section class="panel">
+      <div class="section-head"><h3>Video-Bibliothek</h3><span class="muted" id="videoCount">0 Videos</span></div>
+      <label class="upload">
+        <input id="videoInput" type="file" accept="video/*" multiple>
+        <span class="upload-icon">＋</span><strong>Videos auswählen</strong>
+        <small>Vorhandene Videodateien vom iPhone hinzufügen</small>
+      </label>
+      <div id="videos" class="empty">Noch keine Videos in deiner Bibliothek.</div>
+      <p class="hint">Die App kann hier lokale Videos anzeigen. Automatisches Speichern aus TikTok-Lives ist in dieser Version nicht enthalten.</p>
+    </section>
+    <section class="notice">
+      <strong>Wichtig zur automatischen Aufnahme</strong>
+      <p>Für 24/7-Aufnahmen braucht es einen dauerhaft laufenden Server und eine zulässige, technisch verfügbare Stream-Quelle. TikTok bietet nicht für jeden Live-Stream eine frei nutzbare Aufnahme-Schnittstelle. Diese App umgeht keine Zugriffsbeschränkungen.</p>
+    </section>
+  </main>
+  <footer>LIVE RECORDER · STARTER VERSION</footer>
+  <script src="app.js"></script>
+</body>
+</html>
