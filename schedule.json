@@ -91,7 +91,12 @@
       "asset_id": 902598467,
       "asset_name": "v121820085496d9.mp4",
       "text": "TikTok Manager Video 9",
-      "status": "pending"
+      "status": "sent",
+      "sent_at": "2026-12-21 19:52",
+      "tg_message_ids": [
+        43,
+        44
+      ]
     },
     {
       "id": "v12182008519274",
@@ -100,7 +105,12 @@
       "asset_id": 902598571,
       "asset_name": "v12182008519274.mp4",
       "text": "TikTok Manager Video 3",
-      "status": "pending"
+      "status": "sent",
+      "sent_at": "2026-12-21 19:52",
+      "tg_message_ids": [
+        45,
+        46
+      ]
     },
     {
       "id": "v121820085785df",
