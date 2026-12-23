@@ -189,7 +189,12 @@
       "asset_id": 902598994,
       "asset_name": "v12182008551680.mp4",
       "text": "TikTok Manager Video 11",
-      "status": "pending"
+      "status": "sent",
+      "sent_at": "2026-12-23 17:30",
+      "tg_message_ids": [
+        57,
+        58
+      ]
     },
     {
       "id": "v12182008528a90",
