@@ -287,7 +287,12 @@
       "asset_id": 907323744,
       "asset_name": "v1218201144b069.mp4",
       "text": "TikTok Manager Video 8",
-      "status": "pending"
+      "status": "sent",
+      "sent_at": "2026-12-25 22:35",
+      "tg_message_ids": [
+        71,
+        72
+      ]
     }
   ],
   "replies": [],
