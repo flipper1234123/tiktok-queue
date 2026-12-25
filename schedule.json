@@ -273,7 +273,12 @@
       "asset_id": 907323645,
       "asset_name": "v12182011446ec9.mp4",
       "text": "TikTok Manager Video 10",
-      "status": "pending"
+      "status": "sent",
+      "sent_at": "2026-12-25 17:30",
+      "tg_message_ids": [
+        69,
+        70
+      ]
     },
     {
       "id": "v1218201144b069",
